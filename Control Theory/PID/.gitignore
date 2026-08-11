@@ -1,0 +1,11 @@
+# PID/ .gitignore
+
+#ignore build directories
+build/
+
+#ignore tests files
+tests/
+
+#ignore IDE local settings
+.vscode/
+*.code-workspace
